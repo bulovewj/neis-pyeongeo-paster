@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>연습용 NEIS 화면 (붙여넣기 테스트)</title>
+<style>
+  body { font-family: "맑은 고딕", sans-serif; margin: 20px; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { border: 1px solid #bbb; padding: 4px 6px; vertical-align: top; }
+  th { background: #e8eef7; }
+  textarea { width: 560px; height: 48px; font-family: inherit; }
+  .note { color: #a00; margin-bottom: 10px; }
+</style>
+</head>
+<body>
+<h3>연습용 화면 — 실제 NEIS처럼 학생마다 [입력칸 → 버튼 → 체크박스] 순서라 TAB 3번이면 다음 학생 칸으로 갑니다.</h3>
+<p class="note">1번 학생 칸을 클릭하고 프로그램의 [시작]을 눌러 보세요. 13번 뒤에는 일부러 다른 모양의 칸을 넣어 두었습니다(검사 기능 확인용).</p>
+<table id="t">
+  <thead><tr><th>번호</th><th>성명</th><th>세부능력 및 특기사항</th><th>확인</th><th>완료</th></tr></thead>
+  <tbody></tbody>
+</table>
+<script>
+  const tb = document.querySelector('#t tbody');
+  for (let i = 1; i <= 15; i++) {
+    const tr = document.createElement('tr');
+    const odd = (i === 14)
+      ? '<input type="text" style="width:120px" aria-label="다른 칸">'
+      : `<textarea aria-label="${i}번 평어" maxlength="500"></textarea>`;
+    tr.innerHTML = `<td>${i}</td><td>학생${i}</td><td>${odd}</td>` +
+      `<td><button type="button">확인</button></td><td><input type="checkbox"></td>`;
+    tb.appendChild(tr);
+  }
+</script>
+</body>
+</html>

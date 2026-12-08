@@ -1,0 +1,22 @@
+# 실행 기록 — 학생 평어·NEIS 화면 정보가 들어 있으므로 절대 올리지 않음
+진단기록.txt
+붙여넣기_기록.txt
+*.log
+
+# 평어 파일 — 학생 정보
+*.xlsx
+*.xlsm
+*.csv
+
+# 빌드 결과물 (exe는 GitHub 릴리스로 배포)
+dist/
+build/
+build_assets/work/
+배포/
+*.zip
+*.spec
+
+# 파이썬
+__pycache__/
+*.pyc
+.venv/
