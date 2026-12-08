@@ -5,7 +5,7 @@
 
 ## 내려받기
 
-[Releases](../../releases) 에서 `NEIS평어붙여넣기_v1.0.zip`을 받아 압축을 풀고
+[Releases](../../releases) 에서 `NEIS-pyeongeo-paster_v1.0.zip`을 받아 압축을 풀고
 `NEIS평어붙여넣기.exe`를 실행하세요. 설치나 Python이 필요 없습니다.
 
 > 처음 실행할 때 "Windows의 PC 보호" 창이 뜨면 **[추가 정보] → [실행]** 을 누르세요.
